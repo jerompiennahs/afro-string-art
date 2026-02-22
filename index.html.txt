@@ -1,0 +1,204 @@
+index html
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Afro String Art Studio</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #0f0f0f;
+  color: #ffffff;
+  line-height: 1.6;
+}
+
+header {
+  background: #000;
+  padding: 20px 10%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  color: #f4b400;
+}
+
+nav a {
+  color: #fff;
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #f4b400;
+}
+
+.hero {
+  height: 90vh;
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+  url('https://images.unsplash.com/photo-1526481280691-3d5a5b2d3d7c') center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 3rem;
+  max-width: 700px;
+}
+
+.section {
+  padding: 70px 10%;
+  text-align: center;
+}
+
+.section h2 {
+  margin-bottom: 20px;
+  color: #f4b400;
+  font-size: 2rem;
+}
+
+.services, .gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.card {
+  background: #1a1a1a;
+  padding: 25px;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  background: #222;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.contact {
+  background: #000;
+  padding: 60px 10%;
+  text-align: center;
+}
+
+.contact p {
+  margin: 10px 0;
+}
+
+button {
+  background: #f4b400;
+  border: none;
+  padding: 12px 30px;
+  cursor: pointer;
+  border-radius: 6px;
+  font-weight: bold;
+  font-size: 1rem;
+  margin-top: 20px;
+}
+
+button:hover {
+  background: #fff;
+  color: #000;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #000;
+  color: #777;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Afro String Art</h1>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Handcrafted String Art That Turns Ideas Into Masterpieces</h2>
+</section>
+
+<section id="about" class="section">
+  <h2>About Us</h2>
+  <p>
+    We create premium handcrafted string art pieces designed with precision and creativity.
+    From personalized name art to corporate logo displays, we transform emotions into visual art.
+  </p>
+</section>
+
+<section id="services" class="section">
+  <h2>Our Services</h2>
+  <div class="services">
+    <div class="card">
+      <h3>Custom Name Art</h3>
+      <p>Personalized string art perfect for gifts and special occasions.</p>
+    </div>
+    <div class="card">
+      <h3>Wall Decor</h3>
+      <p>Modern handcrafted wall pieces for homes and offices.</p>
+    </div>
+    <div class="card">
+      <h3>Corporate Branding</h3>
+      <p>Custom logo string art for businesses and events.</p>
+    </div>
+  </div>
+</section>
+
+<section id="gallery" class="section">
+  <h2>Gallery</h2>
+  <div class="gallery">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4" alt="String Art Sample 1">
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1528698827591-e19ccd7bc23d" alt="String Art Sample 2">
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" alt="String Art Sample 3">
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact Us</h2>
+  <p>Phone: +256 7XX XXX XXX</p>
+  <p>Email: info@afrostringart.com</p>
+  <button onclick="alert('Thank you! We will contact you shortly.')">
+    Order a Custom Piece
+  </button>
+</section>
+
+<footer>
+  <p>© 2026 Afro String Art Studio. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
